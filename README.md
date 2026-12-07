@@ -32,7 +32,7 @@ This project serves as a practical reference architecture demonstrating how to e
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com<your-username>/repo-hygiene-agent.git
+git clone https://github.com/AI-Agentic-Applications/repo-hygiene-agent.git
 cd repo-hygiene-agent
 pip install -r requirements.txt
 ```
