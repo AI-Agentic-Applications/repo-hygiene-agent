@@ -1,16 +1,18 @@
-# repo-hygiene-agent
-Read-only GitHub issue triage agent built with the Copilot SDK, GitHub MCP Server, and deterministic preToolUse policy hooks.
-
-
 # 🛡️ Repo Hygiene Agent (Copilot SDK + GitHub MCP Stress Test)
 
-A lightweight, read-only GitHub repository triage agent built with the **Microsoft / GitHub Copilot SDK** (`microsoft-copilot-sdk`) and the official **GitHub MCP Server**. 
+Read-only GitHub issue triage agent built with the Copilot SDK, GitHub MCP Server, and deterministic preToolUse policy hooks.
+
+In software engineering and DevOps, **"repo hygiene"** (repository hygiene) is a widely used industry term for keeping a codebase clean, organized, and healthy—specifically tasks like triaging stale issues, labeling bugs, flagging missing reproduction steps, and cleaning up old pull requests.
+
+
+
+Here lightweight, read-only GitHub repository triage agent built with the **Microsoft / GitHub Copilot SDK** (`microsoft-copilot-sdk`) and the official **GitHub MCP Server**. 
 
 This project serves as a practical reference architecture demonstrating how to embed a production agent harness with **deterministic `preToolUse` security guardrails** and **`postToolUse` audit logging**—eliminating fragile custom `while` loops while keeping strict code-level control over what an autonomous agent can execute.
 
-<!--
-> 📖 **Architectural Deep-Dive:** Read the full review and benchmark analysis of the Copilot SDK on [**Ai-agentic-applicatins.com**](https://ai-agentic-applicatins.com) *(replace with your exact article URL once published)*.
--->
+
+> 📖 **Architectural Deep-Dive:** Read the full review of the Copilot SDK on [**Ai-agentic-applicatins.com**](https://ai-agentic-applications.com/Agent-Frameworks-SDKs/Inside-the-GitHub-Microsoft-Copilot-SDK) *(replace with your exact article URL once published)*.
+
 
 ---
 
