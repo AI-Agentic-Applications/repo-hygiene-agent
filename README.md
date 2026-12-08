@@ -15,6 +15,28 @@ This project serves as a practical reference architecture demonstrating how to e
 
 ![repo-hygiene-agent](https://github.com/AI-Agentic-Applications/repo-hygiene-agent/blob/main/docs/imgs/repo-hygiene-agent%20.jpg)
 
+
+## 🗺️ Architecture & Guardrail Flow
+
+```mermaid
+flowchart LR
+    A["<b>1. Python Entrypoint</b><br/>CopilotClient Session<br/>(triage_agent.py)"] --> B{"<b>2. Pre-Tool Guardrail</b><br/>on_pre_tool_use()<br/>Allowlist Check"}
+
+    B -- "✅ Read-Only Tool<br/>(list_issues)" --> C["<b>3. GitHub MCP Server</b><br/>@modelcontextprotocol/<br/>server-github"]
+    B -- "🛑 Mutating Tool<br/>(add_issue_comment)" --> D["<b>Blocked (Fail-Closed)</b><br/>Return permissionDecision: deny<br/>+ Policy Reason to LLM"]
+
+    C --> E["<b>4. Post-Tool Audit</b><br/>on_post_tool_use()<br/>Log Payload & Latency"]
+    D -. "Agent Adapts Safely" .-> F["<b>5. Final Output</b><br/>Clean Markdown Triage Report<br/>(Zero Repo Mutations)"]
+    E --> F
+
+    style A fill:#161b22,stroke:#58a6ff,stroke-width:2px,color:#f0f6fc
+    style B fill:#161b22,stroke:#d29922,stroke-width:2px,color:#f0f6fc
+    style C fill:#0f291e,stroke:#2ea043,stroke-width:2px,color:#f0f6fc
+    style D fill:#321618,stroke:#f85149,stroke-width:2px,color:#f0f6fc
+    style E fill:#161b22,stroke:#58a6ff,stroke-width:2px,color:#f0f6fc
+    style F fill:#0f291e,stroke:#2ea043,stroke-width:2px,color:#f0f6fc
+```
+
 ---
 
 ## ✨ What This Reference Includes
