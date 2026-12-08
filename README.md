@@ -16,6 +16,16 @@ This project serves as a practical reference architecture demonstrating how to e
 ![repo-hygiene-agent](https://github.com/AI-Agentic-Applications/repo-hygiene-agent/blob/main/docs/imgs/repo-hygiene-agent%20.jpg)
 
 
+
+---
+
+## ✨ What This Reference Includes
+
+1. **Native GitHub MCP Integration:** Connects the Copilot runtime directly to `@modelcontextprotocol/server-github` to inspect open issues, pull requests, and repository metadata.
+2. **Fail-Closed Policy Guardrails (`on_pre_tool_use`):** Intercepts every tool call *before* execution against an explicit allowlist (`ALLOWED_READ_ONLY_TOOLS`). Any mutating action (such as posting comments, closing issues, or running shell commands) is blocked at the runtime layer, returning a structured denial reason to the LLM so it adapts safely.
+3. **Payload & Latency Auditing (`on_post_tool_use`):** Logs tool output footprints before they enter the model's context window—providing a clean hook point for PII/secret scrubbing or token-bloat monitoring.
+
+
 ## 🗺️ Architecture & Guardrail Flow
 
 ```mermaid
@@ -37,13 +47,6 @@ flowchart LR
     style F fill:#0f291e,stroke:#2ea043,stroke-width:2px,color:#f0f6fc
 ```
 
----
-
-## ✨ What This Reference Includes
-
-1. **Native GitHub MCP Integration:** Connects the Copilot runtime directly to `@modelcontextprotocol/server-github` to inspect open issues, pull requests, and repository metadata.
-2. **Fail-Closed Policy Guardrails (`on_pre_tool_use`):** Intercepts every tool call *before* execution against an explicit allowlist (`ALLOWED_READ_ONLY_TOOLS`). Any mutating action (such as posting comments, closing issues, or running shell commands) is blocked at the runtime layer, returning a structured denial reason to the LLM so it adapts safely.
-3. **Payload & Latency Auditing (`on_post_tool_use`):** Logs tool output footprints before they enter the model's context window—providing a clean hook point for PII/secret scrubbing or token-bloat monitoring.
 
 ---
 ## 🚀 Quickstart
