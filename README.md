@@ -11,7 +11,7 @@ Here lightweight, read-only GitHub repository triage agent built with the **Micr
 This project serves as a practical reference architecture demonstrating how to embed a production agent harness with **deterministic `preToolUse` security guardrails** and **`postToolUse` audit logging**—eliminating fragile custom `while` loops while keeping strict code-level control over what an autonomous agent can execute.
 
 
-> 📖 **Architectural Deep-Dive:** Read the full review of the Copilot SDK on [**Ai-agentic-applicatins.com**](https://ai-agentic-applications.com/Agent-Frameworks-SDKs/Inside-the-GitHub-Microsoft-Copilot-SDK) *(replace with your exact article URL once published)*.
+> 📖 **Architectural Deep-Dive:** Read the full review of the Copilot SDK on [**ai-agentic-applicatins.com**](https://ai-agentic-applications.com/Agent-Frameworks-SDKs/Inside-the-GitHub-Microsoft-Copilot-SDK).
 
 
 ---
@@ -23,8 +23,9 @@ This project serves as a practical reference architecture demonstrating how to e
 3. **Payload & Latency Auditing (`on_post_tool_use`):** Logs tool output footprints before they enter the model's context window—providing a clean hook point for PII/secret scrubbing or token-bloat monitoring.
 
 ---
-
 ## 🚀 Quickstart
+<details>
+<summary>expand</summary>
 
 ### Prerequisites
 - **Python 3.10+**
@@ -71,6 +72,7 @@ Starting triage audit on github/copilot-sdk...
 ```
 
 ---
+</details>
 
 ## 🏗️ Extending This Pattern for Production
 
