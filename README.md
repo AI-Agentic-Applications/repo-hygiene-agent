@@ -13,6 +13,7 @@ This project serves as a practical reference architecture demonstrating how to e
 
 > 📖 **Architectural Deep-Dive:** Read the full review of the Copilot SDK on [**ai-agentic-applicatins.com**](https://ai-agentic-applications.com/Agent-Frameworks-SDKs/Inside-the-GitHub-Microsoft-Copilot-SDK).
 
+![repo-hygiene-agent](https://github.com/AI-Agentic-Applications/repo-hygiene-agent/blob/main/docs/imgs/repo-hygiene-agent%20.jpg)
 
 ---
 
